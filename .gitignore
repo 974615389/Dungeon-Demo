@@ -1,0 +1,7 @@
+/Godot.exe
+/Saves/
+/Preview/
+/preview.png
+*.log
+*.zip
+.godot/

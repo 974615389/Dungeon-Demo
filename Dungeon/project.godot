@@ -1,0 +1,16 @@
+config_version=5
+[application]
+config/name="地城主宰"
+run/main_scene="res://world.tscn"
+[display]
+window/size/viewport_width=1152
+window/size/viewport_height=648
+window/stretch/mode="canvas_items"
+[rendering]
+shader_compiler/shader_cache/enabled=false
+renderer/rendering_method="gl_compatibility"
+
+[debug]
+file_logging/enable_file_logging=false
+
+
